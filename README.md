@@ -2,6 +2,8 @@
 
 Blog web desarrollado con Django como entrega final del curso de Python. Cualquier visitante puede leer y buscar publicaciones, las personas registradas pueden escribir sus propios posts con imagen, editarlos, eliminarlos y personalizar su perfil.
 
+<img width="1837" height="903" alt="image" src="https://github.com/user-attachments/assets/670418f9-520f-4876-8f99-62a5daa29705" />
+
 ## Tecnologías
 
 - Python 3.10 o superior
