@@ -1,6 +1,6 @@
-# Mi Blog — Proyecto final del curso de Python
+# Mi Blog — Proyecto final de Python
 
-Blog web desarrollado con **Django** como entrega final del curso de Python. Cualquier visitante puede leer y buscar publicaciones; las personas registradas pueden escribir sus propios posts con imagen, editarlos, eliminarlos y personalizar su perfil.
+Blog web desarrollado con Django como entrega final del curso de Python. Cualquier visitante puede leer y buscar publicaciones, las personas registradas pueden escribir sus propios posts con imagen, editarlos, eliminarlos y personalizar su perfil.
 
 ## Tecnologías
 
@@ -16,7 +16,7 @@ Blog web desarrollado con **Django** como entrega final del curso de Python. Cua
 **Publicaciones (desde la interfaz web)**
 - Listado de posts con imagen, autor y fecha.
 - Detalle de cada post.
-- Crear, editar y eliminar posts (solo usuarios logueados; cada persona solo puede editar o eliminar **sus** posts).
+- Crear, editar y eliminar posts (solo usuarios logueados, cada persona solo puede editar o eliminar sus posts).
 - Imagen opcional por post: si un post no tiene imagen, se muestra un recuadro "Sin imagen" y la página no se rompe.
 - Estado *Borrador* / *Publicado*: los borradores solo los ve su autor.
 
@@ -117,24 +117,16 @@ Abrí http://127.0.0.1:8000/ en el navegador.
 
 ## Cómo probar el proyecto desde cero
 
-El repositorio **no** incluye `db.sqlite3` ni la carpeta `media/` (están en `.gitignore`), así que el blog arranca vacío. Para probarlo:
+El repositorio no incluye `db.sqlite3` ni la carpeta `media/` (están en `.gitignore`), así que el blog arranca vacío. Para probarlo:
 
-1. Entrá a **Registrarse** y creá una cuenta. Quedás logueado automáticamente.
-2. Usá **Nuevo post** para crear un post con imagen y otro sin imagen.
-3. Abrí un post y probá **Editar** y **Eliminar**.
-4. Probá el **buscador** con una palabra que exista y con una que no.
-5. Entrá a **Mi perfil → Editar perfil** y subí una imagen de perfil.
-6. **Cerrá sesión** e intentá abrir http://127.0.0.1:8000/posts/crear/ : el sitio te manda al login.
+1. Entrá a Registrarse y creá una cuenta. Quedás logueado automáticamente.
+2. Usá Nuevo post para crear un post con imagen y otro sin imagen.
+3. Abrí un post y probá Editar y Eliminar.
+4. Probá el buscador con una palabra que exista y con una que no.
+5. Entrá a Mi perfil → Editar perfil y subí una imagen de perfil.
+6. Cerrá sesión e intentá abrir http://127.0.0.1:8000/posts/crear/ : el sitio te manda al login.
 
 Las imágenes subidas se guardan en la carpeta `media/` (se crea sola).
-
-## Tests automáticos
-
-```bash
-python manage.py test
-```
-
-Comprueban el CRUD, la carga de imágenes, la búsqueda, el registro, login/logout y que las rutas protegidas redirijan al login.
 
 ## Rutas principales
 
