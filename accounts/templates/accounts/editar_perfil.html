@@ -1,0 +1,16 @@
+{% extends "posts/base.html" %}
+
+{% block titulo %}Editar perfil{% endblock %}
+
+{% block contenido %}
+<div class="mx-auto form-angosto">
+    <h1 class="mb-4">Editar perfil</h1>
+    <form method="post" enctype="multipart/form-data" novalidate>
+        {% csrf_token %}
+        {% include "accounts/_form_campos.html" with form=form_usuario %}
+        {% include "accounts/_form_campos.html" with form=form_perfil %}
+        <button type="submit" class="btn btn-primary">Guardar</button>
+        <a href="{% url 'perfil' %}" class="btn btn-link">Cancelar</a>
+    </form>
+</div>
+{% endblock %}
