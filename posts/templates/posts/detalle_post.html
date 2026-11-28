@@ -1,0 +1,29 @@
+{% extends "posts/base.html" %}
+
+{% block titulo %}{{ post.titulo }}{% endblock %}
+
+{% block contenido %}
+<article class="mx-auto post-detalle">
+    <h1>{{ post.titulo }}</h1>
+    <p class="text-muted">
+        Por {{ post.autor.username }} · {{ post.fecha_creacion|date:"d/m/Y H:i" }}
+        {% if post.estado == "borrador" %}<span class="badge bg-secondary">Borrador</span>{% endif %}
+    </p>
+
+    {% if post.imagen %}
+        <img src="{{ post.imagen.url }}" class="img-fluid rounded mb-4" alt="{{ post.titulo }}">
+    {% endif %}
+
+    <div class="post-contenido">{{ post.contenido|linebreaks }}</div>
+
+    {# Mostrar u ocultar botones es solo comodidad: la protección real está en las views #}
+    {% if user == post.autor %}
+        <div class="d-flex gap-2 mt-4">
+            <a href="{% url 'editar_post' post.slug %}" class="btn btn-outline-primary">Editar</a>
+            <a href="{% url 'eliminar_post' post.slug %}" class="btn btn-outline-danger">Eliminar</a>
+        </div>
+    {% endif %}
+
+    <a href="{% url 'lista_posts' %}" class="btn btn-link px-0 mt-3">&larr; Volver al listado</a>
+</article>
+{% endblock %}
