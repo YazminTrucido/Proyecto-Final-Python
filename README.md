@@ -55,8 +55,8 @@ blog/
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/USUARIO/NOMBRE-DEL-REPO.git
-cd NOMBRE-DEL-REPO
+git clone https://github.com/YazminTrucido/Proyecto-Final-Python.git
+cd Proyecto-Final-Python
 ```
 
 ### 2. Crear y activar el entorno virtual
