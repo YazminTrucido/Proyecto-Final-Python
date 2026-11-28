@@ -4,7 +4,6 @@ Blog web desarrollado con Django como entrega final del curso de Python. Cualqui
 
 <img width="1600" height="849" alt="image" src="https://github.com/user-attachments/assets/75688b2d-374a-4f5e-8df2-698a27725a60" />
 
-
 ## Tecnologías
 
 - Python 3.10 o superior
@@ -146,6 +145,25 @@ Las imágenes subidas se guardan en la carpeta `media/` (se crea sola).
 | `/accounts/perfil/` | Ver perfil | Sí |
 | `/accounts/perfil/editar/` | Editar perfil | Sí |
 | `/admin/` | Panel de administración | Superusuario |
+
+## Capturas de pantalla
+
+Evidencia de las pruebas de funcionamiento (carpeta [`testing_evidence/`](testing_evidence/)):
+
+| Prueba | Qué muestra | Captura |
+|---|---|---|
+| Inicio | Listado de posts | [Ver](testing_evidence/TC_Inicio.jpeg) |
+| Crear cuenta | Formulario de registro | [Ver](testing_evidence/TC_CrearCuenta.jpeg) |
+| Cuenta creada | Usuario registrado y con sesión iniciada | [Ver](testing_evidence/TC_CuentaCreada.jpeg) |
+| Iniciar sesión | Login después de cerrar sesión | [Ver](testing_evidence/TC_IniciarSesionCerrada.jpeg) |
+| Post con imagen | Creación y vista de un post con imagen | [Ver](testing_evidence/TC_PostConImagen.jpeg) |
+| Post sin imagen | El template no se rompe si falta la imagen | [Ver](testing_evidence/TC_PostSinImagen.jpeg) |
+| Post editado | Edición de un post desde la web | [Ver](testing_evidence/TC_PostEditado.jpeg) |
+| Eliminar post | Confirmación y eliminación de un post | [Ver](testing_evidence/TC_EliminarPost.jpeg) |
+| Editar perfil | Edición del perfil e imagen de perfil | [Ver](testing_evidence/TC_EditarPerfil.jpeg) |
+| Búsqueda con resultados | Búsqueda por título o contenido | [Ver](testing_evidence/TC_BusquedaEncontrada.jpeg) |
+| Búsqueda sin resultados | Aviso cuando no hay coincidencias | [Ver](testing_evidence/TC_BusquedaNoEncontrada.jpeg) |
+| Acceso no autorizado | Un visitante sin sesión es redirigido al login | [Ver](testing_evidence/TC_AccesoNoAutorizado.jpeg) |
 
 ## Autora
 
